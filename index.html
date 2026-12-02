@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">S1LF1: Asisten AI pribadi untuk Windows</title>
+  <meta name="description" content="S1LF1 adalah asisten AI pribadi untuk Windows 10/11 64-bit. Terima perintah suara atau tulisan, jalankan tugas, dan laporkan hasilnya." data-i18n-content="meta.description">
+  <meta name="theme-color" content="#0f0a26">
+  <link rel="icon" href="assets/app-icon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/app-icon.jpeg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#konten" data-i18n="a11y.skip">Lewati ke konten</a>
+  <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
+
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="brand" href="#atas" aria-label="S1LF1, kembali ke atas" data-i18n-aria-label="a11y.brand">
+        <span class="brand__mark" aria-hidden="true"><img src="assets/logo-1x1-transparent.png" alt="" width="1024" height="1024"></span>
+        <span class="wordmark">S<span class="wordmark__i">1</span>LF<span class="wordmark__i">1</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Navigasi utama" data-i18n-aria-label="a11y.nav">
+        <a href="#fitur" data-i18n="nav.features">Fitur</a>
+        <a href="#demo" data-i18n="nav.demo">Demo</a>
+        <a href="#cara-kerja" data-i18n="nav.how">Cara kerja</a>
+        <a href="#teknologi" data-i18n="nav.tech">Teknologi</a>
+        <a href="#unduh" data-i18n="nav.download">Unduh</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria-label="a11y.lang">
+        <button class="lang-switch__option" type="button" data-lang-option="id" aria-pressed="true" lang="id" aria-label="Bahasa Indonesia">ID</button>
+        <button class="lang-switch__option" type="button" data-lang-option="en" aria-pressed="false" lang="en" aria-label="English">EN</button>
+      </div>
+      <a class="nav-github" href="https://github.com/Eriot32/jarvis-ai-assistant" target="_blank" rel="noopener noreferrer" aria-label="Kode sumber S1LF1 di GitHub" data-i18n-aria-label="a11y.github">
+        <svg class="icon icon--github" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path fill="currentColor" stroke="none" d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.7.41.35.78 1.04.78 2.1 0 1.52-.01 2.75-.01 3.12 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"></path>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <p class="visually-hidden" role="status" data-lang-status></p>
+
+  <main id="konten">
+    <section class="hero" id="atas" aria-labelledby="hero-title">
+      <div class="hero__backdrop" aria-hidden="true">
+        <img src="assets/images/silfi-welcome-page.png" alt="" width="1920" height="1032">
+      </div>
+      <canvas class="hero__ascii" data-hero-ascii aria-hidden="true"></canvas>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <span class="hero__mark" aria-hidden="true"><img src="assets/logo-1x1-transparent.png" alt="" width="1024" height="1024"></span>
+        <h1 class="hero__title" id="hero-title"><span class="wordmark">S<span class="wordmark__i">1</span>LF<span class="wordmark__i">1</span></span></h1>
+        <p class="hero__identity">
+          <span data-i18n="identity.line">Sistem Interaktif, Logis, Fleksibel, dan Inteligent</span>
+        </p>
+        <p class="hero__intro">Say the word, Master</p>
+        <a class="button button--hero" href="TODO_DOWNLOAD_URL" download>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path>
+          </svg>
+          <span data-i18n="hero.download">Unduh</span>
+          <span class="wordmark">S1LF1</span>
+        </a>
+        <p class="hero__note" data-i18n="hero.note">Khusus Windows 10/11 64-bit.</p>
+
+        <figure class="hero-shot">
+          <div class="hero-shot__frame">
+            <img class="hero-shot__image" src="assets/images/silfi-welcome-page.png" alt="Tampilan awal S1LF1 di Windows dengan karakter pendamping dan kolom perintah." data-i18n-alt="hero.shotAlt" fetchpriority="high" width="1920" height="1032">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="fitur" aria-labelledby="fitur-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="fitur-title"><span data-i18n="features.title.lead">Yang bisa</span> <span class="wordmark">S1LF1</span> <span data-i18n="features.title.tail">lakukan</span></h2>
+        </header>
+
+        <ul class="feature-grid" aria-label="Kemampuan utama S1LF1" data-i18n-aria-label="a11y.features">
+          <li class="feature-card">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z" />
+                <path d="M5 11v1a7 7 0 0 0 14 0v-1" />
+                <path d="M12 19v2" />
+                <path d="M8 21h8" />
+              </svg>
+            </span>
+            <h3 class="feature-card__title" data-i18n="features.voice.title">Aktivasi suara</h3>
+            <p class="feature-card__text" data-i18n="features.voice.text">Ucapkan kata pemicu (wake word), lalu berbicara dalam bahasa Indonesia atau Inggris. Balasan keluar sebagai teks dan suara.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3 12h18" />
+                <path d="M12 3c2.5 2.4 4 5.6 4 9s-1.5 6.6-4 9c-2.5-2.4-4-5.6-4-9s1.5-6.6 4-9Z" />
+              </svg>
+            </span>
+            <h3 class="feature-card__title" data-i18n="features.search.title">Pencarian internet</h3>
+            <p class="feature-card__text" data-i18n="features.search.text">Cari informasi lewat API Tavily atau Serper, lalu baca isi halaman yang ditemukan sebelum menjawab.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <circle cx="8" cy="15" r="3" />
+                <path d="m10.5 12.5 7-7" />
+                <path d="m16 7 2 2" />
+                <path d="m14 9 2 2" />
+              </svg>
+            </span>
+            <h3 class="feature-card__title" data-i18n="features.byok.title">Model sendiri (BYOK)</h3>
+            <p class="feature-card__text" data-i18n="features.byok.text">Hubungkan model lewat endpoint (alamat API) yang kompatibel dengan OpenAI: OpenAI, Gemini, Groq, OpenRouter, atau model lokal.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M12 3 4.5 6v5.5c0 4.5 3.1 7.7 7.5 9.5 4.4-1.8 7.5-5 7.5-9.5V6L12 3Z" />
+                <path d="m8.5 12 2.5 2.5 4.5-4.5" />
+              </svg>
+            </span>
+            <h3 class="feature-card__title" data-i18n="features.security.title">Keamanan &amp; izin</h3>
+            <p class="feature-card__text" data-i18n="features.security.text">Tindakan berisiko diperiksa dulu oleh lapisan izin. Anda bisa memilih tanya, izinkan, atau tolak. Kunci API disimpan di Windows Credential Manager.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <rect x="4" y="4" width="6" height="6" rx="1.5" />
+                <rect x="14" y="4" width="6" height="6" rx="1.5" />
+                <rect x="4" y="14" width="6" height="6" rx="1.5" />
+                <rect x="14" y="14" width="6" height="6" rx="1.5" />
+              </svg>
+            </span>
+            <h3 class="feature-card__title" data-i18n="features.apps.title">Kontrol aplikasi</h3>
+            <p class="feature-card__text" data-i18n="features.apps.text">Backend memindai aplikasi terpasang, mencocokkan nama, lalu membuka atau menutupnya sesuai perintah.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M18 8a6 6 0 1 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9" />
+                <path d="M10 21h4" />
+              </svg>
+            </span>
+            <h3 class="feature-card__title" data-i18n="features.reminders.title">Pengingat</h3>
+            <p class="feature-card__text" data-i18n="features.reminders.text">Buat pengingat relatif, absolut, atau berulang. Datanya tersimpan lokal dan tetap ada setelah aplikasi dimulai ulang.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+            </span>
+            <h3 class="feature-card__title" data-i18n="features.history.title">Riwayat lokal</h3>
+            <p class="feature-card__text" data-i18n="features.history.text">Cari, sematkan, ganti nama, atau hapus riwayat obrolan yang tersimpan lokal di komputer.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <path d="m7 9 3 3-3 3" />
+                <path d="M13 15h4" />
+              </svg>
+            </span>
+            <h3 class="feature-card__title" data-i18n="features.automation.title">Otomasi desktop</h3>
+            <p class="feature-card__text" data-i18n="features.automation.text">Jalankan otomasi browser dan desktop, lalu kelola file, volume, screenshot, atau perintah PowerShell lewat tool.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--band" id="demo" aria-labelledby="demo-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="demo-title"><span data-i18n="demo.title.lead">Lihat</span> <span class="wordmark">S1LF1</span> <span data-i18n="demo.title.tail">bekerja</span></h2>
+          <p data-i18n="demo.intro">Demo berisi rekaman asli aplikasi, dari frontend sampai respons backend. Media akan ditampilkan setelah berkasnya ditambahkan.</p>
+        </header>
+
+        <figure class="demo">
+          <div class="demo__frame">
+            <span class="todo-badge">TODO</span>
+            <svg class="todo-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="m10 9 5 3-5 3V9Z"></path>
+            </svg>
+            <p class="todo-title" data-i18n="demo.todoTitle">Media demo belum tersedia</p>
+            <p class="todo-path"><span data-i18n="demo.todoLead">Tambahkan tangkapan layar, GIF, atau video pendek ke</span> <code>assets/media/</code>.</p>
+          </div>
+          <figcaption data-i18n="demo.caption">Placeholder: media demo asli belum ditambahkan.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="cara-kerja" aria-labelledby="cara-kerja-title">
+      <div class="container work-layout">
+        <header class="section-head work-head">
+          <h2 id="cara-kerja-title" data-i18n="work.title">Cara kerja</h2>
+          <p><span data-i18n="work.intro.lead">Anda cukup bicara atau mengetik. Model AI memilih langkah yang perlu diambil, lalu</span> <span class="wordmark">S1LF1</span> <span data-i18n="work.intro.tail">mengerjakannya dan membalas dengan hasil asli.</span></p>
+        </header>
+
+        <ol class="workflow">
+          <li class="workflow__step">
+            <span class="workflow__number" aria-hidden="true">01</span>
+            <div class="workflow__content">
+              <h3 data-i18n="work.step1.title">Bicara atau mengetik</h3>
+              <p data-i18n="work.step1.text">Ucapkan kata pemicu (wake word), lalu bicara dalam bahasa Indonesia atau Inggris. Anda juga bisa langsung mengetik perintahnya.</p>
+            </div>
+          </li>
+          <li class="workflow__step">
+            <span class="workflow__number" aria-hidden="true">02</span>
+            <div class="workflow__content">
+              <h3 data-i18n="work.step2.title">Model memilih langkah</h3>
+              <p data-i18n="work.step2.text">Model AI yang Anda hubungkan membaca perintah, lalu memutuskan apakah cukup menjawab atau perlu memakai alat bantu (tool).</p>
+            </div>
+          </li>
+          <li class="workflow__step">
+            <span class="workflow__number" aria-hidden="true">03</span>
+            <div class="workflow__content">
+              <h3><span class="wordmark">S1LF1</span> <span data-i18n="work.step3.title">mengerjakan tugas</span></h3>
+              <p><span class="wordmark">S1LF1</span> <span data-i18n="work.step3.text">membuka aplikasi, mencari informasi, atau menyiapkan pengingat. Tindakan berisiko bisa meminta persetujuan lebih dulu, sesuai pengaturan Anda: tanya, izinkan, atau tolak.</span></p>
+            </div>
+          </li>
+          <li class="workflow__step">
+            <span class="workflow__number" aria-hidden="true">04</span>
+            <div class="workflow__content">
+              <h3 data-i18n="work.step4.title">Hasilnya kembali ke Anda</h3>
+              <p><span class="wordmark">S1LF1</span> <span data-i18n="work.step4.text">membalas dengan teks dan suara berisi hasil aslinya. Tombol Stop menghentikan permintaan yang sedang berjalan.</span></p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--band" id="teknologi" aria-labelledby="teknologi-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="teknologi-title" data-i18n="tech.title">Teknologi dan kebutuhan</h2>
+          <p><span class="wordmark">S1LF1</span> <span data-i18n="tech.intro">berjalan di Windows dengan Python, PyWebView, Vite, dan TypeScript. Model AI-nya Anda pilih dan hubungkan sendiri.</span></p>
+        </header>
+
+        <div class="tech-layout">
+          <dl class="tech-list">
+            <div>
+              <dt data-i18n="tech.frontend.term">Frontend</dt>
+              <dd data-i18n="tech.frontend.desc">Vite dan TypeScript. Bagian yang Anda lihat dan klik.</dd>
+            </div>
+            <div>
+              <dt data-i18n="tech.backend.term">Backend</dt>
+              <dd data-i18n="tech.backend.desc">Python. Menjalankan perintah, memanggil tool, dan menghubungi model AI.</dd>
+            </div>
+            <div>
+              <dt data-i18n="tech.shell.term">Desktop shell</dt>
+              <dd data-i18n="tech.shell.desc">PyWebView. Menampilkan frontend di jendela aplikasi Windows.</dd>
+            </div>
+            <div>
+              <dt data-i18n="tech.model.term">Model AI</dt>
+              <dd data-i18n="tech.model.desc">Endpoint (alamat API) yang kompatibel dengan OpenAI. Pilih OpenAI, Gemini, Groq, OpenRouter, atau model lokal.</dd>
+            </div>
+            <div>
+              <dt data-i18n="tech.storage.term">Penyimpanan</dt>
+              <dd data-i18n="tech.storage.desc">Riwayat obrolan dan pengaturan disimpan di komputer Anda, di folder aplikasi.</dd>
+            </div>
+            <div>
+              <dt data-i18n="tech.system.term">Sistem</dt>
+              <dd data-i18n="tech.system.desc">Windows 10/11, 64-bit.</dd>
+            </div>
+          </dl>
+
+          <aside class="limits" aria-label="Catatan penggunaan" data-i18n-aria-label="a11y.limits">
+            <ul>
+              <li data-i18n="tech.limits1">Pengenalan suara (STT) dan suara bawaan (TTS) memerlukan internet. Perintah tulisan untuk tugas lokal tetap bisa dipakai saat offline.</li>
+              <li data-i18n="tech.limits2">Model AI memerlukan internet, kecuali Anda memakai model lokal. Pesan Anda diteruskan ke penyedia model pilihan Anda.</li>
+              <li data-i18n="tech.limits3">Suara bawaan mengirim teks balasan ke layanan suara online Microsoft.</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="unduh" aria-labelledby="unduh-title">
+      <div class="container">
+        <div class="download-panel">
+          <div class="download-copy">
+            <h2 id="unduh-title"><span data-i18n="download.title.lead">Unduh</span> <span class="wordmark">S1LF1</span></h2>
+            <p data-i18n="download.intro">Tersedia untuk Windows 10/11 64-bit. Pilih installer atau versi portabel.</p>
+            <div class="download-actions">
+              <div class="download-option">
+                <a class="button button--primary" href="TODO_DOWNLOAD_URL_SETUP" download>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path>
+                  </svg>
+                  <span data-i18n="download.installer">Unduh Installer (Setup)</span>
+                </a>
+                <p class="download-option__note" data-i18n="download.installerNote">Pasang seperti aplikasi Windows biasa.</p>
+              </div>
+              <div class="download-option">
+                <a class="button button--secondary" href="TODO_DOWNLOAD_URL_PORTABLE" download>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path>
+                  </svg>
+                  <span data-i18n="download.portable">Unduh Portabel (ZIP)</span>
+                </a>
+                <p class="download-option__note" data-i18n="download.portableNote">Ekstrak, lalu jalankan. Tanpa instalasi.</p>
+              </div>
+            </div>
+            <p class="todo-note"><span class="todo-badge todo-badge--inline">TODO</span> <span data-i18n="download.todoNote">Tautan unduhan belum diisi.</span></p>
+          </div>
+
+          <ul class="requirements">
+            <li><strong data-i18n="download.req.system.term">Sistem</strong> <span data-i18n="download.req.system.text">Windows 10/11, 64-bit.</span></li>
+            <li><strong data-i18n="download.req.model.term">Model AI</strong> <span data-i18n="download.req.model.text">Butuh kunci API model sendiri. Isi di Pengaturan saat pertama kali dijalankan.</span></li>
+            <li><strong data-i18n="download.req.webview.term">WebView2</strong> <span data-i18n="download.req.webview.text">Butuh runtime Microsoft Edge WebView2. Sudah tersedia di Windows 11 dan Windows 10 terbaru.</span></li>
+            <li><strong data-i18n="download.req.smartscreen.term">SmartScreen</strong> <span data-i18n="download.req.smartscreen.lead">Aplikasi belum ditandatangani. Jika muncul peringatan, pilih</span> <span lang="en">More info</span><span data-i18n="download.req.smartscreen.mid">, lalu</span> <span lang="en">Run anyway</span>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">
+          <span class="footer-brand__mark" aria-hidden="true"><img src="assets/logo-1x1-transparent.png" alt="" width="1024" height="1024"></span>
+          <span class="wordmark">S<span class="wordmark__i">1</span>LF<span class="wordmark__i">1</span></span>
+        </p>
+        <p class="footer-tagline" data-i18n="identity.line">Sistem Interaktif, Logis, Fleksibel, dan Inteligent</p>
+      </div>
+      <div class="footer-meta">
+        <p class="footer-links">
+          <a class="footer-github" href="https://github.com/Eriot32/jarvis-ai-assistant" target="_blank" rel="noopener noreferrer">
+            <svg class="icon icon--github" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path fill="currentColor" stroke="none" d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.7.41.35.78 1.04.78 2.1 0 1.52-.01 2.75-.01 3.12 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"></path>
+            </svg>
+            <span data-i18n="footer.source">Kode sumber</span>
+          </a>
+        </p>
+        <p><span data-i18n="footer.createdBy">Dibuat oleh:</span> <span class="todo-inline">TODO</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Kembali ke atas" data-i18n-aria-label="a11y.backToTop" hidden>
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M12 19V5M5 12l7-7 7 7"></path>
+    </svg>
+  </button>
+
+  <script src="js/i18n.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/hero.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

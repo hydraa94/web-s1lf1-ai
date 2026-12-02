@@ -1,0 +1,65 @@
+/* Design tokens: one accent, dark-only interface matching the S1LF1 app. */
+:root {
+  color-scheme: dark;
+
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system,
+    BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-brand: "Sora", "Segoe UI", system-ui, sans-serif;
+
+  --accent: #c2aeff;
+  --accent-strong: #ded3ff;
+  --accent-soft: rgba(194, 174, 255, 0.14);
+  --identity-accent: #c2aeff;
+
+  --feature-card: #150e2f;
+  --feature-card-hover: #1b123b;
+  --feature-line: rgba(196, 181, 253, 0.16);
+  --feature-label: #c4b5fd;
+  --feature-text: #cfc6e3;
+  --feature-icon: #e9e2ff;
+  --wordmark-gradient: linear-gradient(135deg, #a78bfa 0%, #d6c7ff 55%, #ffffff 100%);
+  --button-bg: #5b3aa8;
+  --button-bg-hover: #6b4bb8;
+  --button-gradient: linear-gradient(135deg, #5b3aa8 0%, #7c5bc9 100%);
+  --button-gradient-hover: linear-gradient(135deg, #6b4bb8 0%, #8d6ed8 100%);
+  --button-text: #ffffff;
+
+  --bg: #0b0720;
+  --surface: #140e2b;
+  --surface-muted: #1a1334;
+  --text: #f2edff;
+  --text-muted: #b8accd;
+  --border: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.18);
+
+  --hero-bg: #0f0a26;
+  --hero-text: #faf7ff;
+  --hero-muted: #c4b9d9;
+  --hero-border: rgba(255, 255, 255, 0.14);
+  --hero-surface: rgba(255, 255, 255, 0.04);
+  --hero-glow: rgba(124, 91, 201, 0.32);
+
+  --header-bg: rgba(15, 10, 38, 0.72);
+  --header-bg-scrolled: rgba(15, 10, 38, 0.92);
+  --header-text: #faf7ff;
+  --header-muted: #c9bedc;
+  --header-border: rgba(255, 255, 255, 0.1);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 24px 60px -36px rgba(0, 0, 0, 0.8);
+  --shadow-hero: 0 40px 90px -40px rgba(0, 0, 0, 0.8);
+
+  --container: 1120px;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --section-y: clamp(4.5rem, 9vw, 8rem);
+  --header-height: 4rem;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --speed: 180ms;
+}

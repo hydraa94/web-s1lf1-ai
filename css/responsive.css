@@ -1,0 +1,138 @@
+/* Responsive adjustments: tablet, phone, and reduced-motion safety. */
+@media (max-width: 960px) {
+  .work-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .work-head {
+    max-width: 40rem;
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tech-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .download-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .requirements {
+    max-width: 40rem;
+  }
+}
+
+@media (max-width: 760px) {
+  :root {
+    --header-height: 5.5rem;
+  }
+
+  .site-header__inner {
+    flex-wrap: wrap;
+    gap: 0.35rem 1rem;
+    height: auto;
+    padding-block: 0.7rem 0.55rem;
+  }
+
+  .site-nav {
+    order: 3;
+    width: 100%;
+    gap: 1.25rem;
+    padding-bottom: 0.15rem;
+    overflow-x: auto;
+    font-size: 0.86rem;
+    white-space: nowrap;
+    scrollbar-width: none;
+  }
+
+  .site-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .lang-switch {
+    margin-left: auto;
+  }
+
+  .nav-github {
+    margin-left: 0;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-top: calc(var(--header-height) + 4rem);
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .footer-meta {
+    text-align: left;
+  }
+}
+
+@media (max-width: 640px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .workflow__step {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+    padding: 1.25rem 1.15rem;
+  }
+
+  .workflow__number {
+    font-size: 1rem;
+    letter-spacing: 0;
+  }
+
+  .workflow__content p {
+    max-width: none;
+  }
+
+  .tech-list > div {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+
+  .download-panel {
+    border-radius: var(--radius-lg);
+  }
+
+  .download-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .demo__frame {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+@media (max-width: 360px) {
+  .site-nav {
+    gap: 0.7rem;
+    font-size: 0.78rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero__title {
+    font-size: clamp(3.5rem, 22vw, 5rem);
+  }
+
+  .todo-icon {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .hero-shot figcaption,
+  .demo figcaption {
+    font-size: 0.78rem;
+  }
+}

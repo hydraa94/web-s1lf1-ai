@@ -1,0 +1,460 @@
+/* Reusable pieces: buttons, placeholders, table, steps, tech, download. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 3rem;
+  padding: 0.78rem 1.45rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.2;
+  transition: background-color var(--speed) ease, border-color var(--speed) ease,
+    color var(--speed) ease, transform var(--speed) var(--ease-out),
+    box-shadow var(--speed) ease;
+}
+
+.button .icon {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+.button--hero {
+  min-height: 3.25rem;
+  padding-inline: 1.6rem;
+  background: linear-gradient(135deg, #ffffff 0%, #e9e1ff 100%);
+  color: #2b1758;
+  box-shadow: 0 18px 40px -22px rgba(10, 5, 30, 0.95);
+}
+
+.button--hero:hover {
+  background: linear-gradient(135deg, #f7f3ff 0%, #ffffff 100%);
+}
+
+.button--primary {
+  background: var(--button-gradient);
+  color: var(--button-text);
+}
+
+.button--primary:hover {
+  background: var(--button-gradient-hover);
+}
+
+.button--secondary {
+  border-color: var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.button--secondary:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.todo-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.24rem 0.55rem;
+  border: 1px solid rgba(196, 181, 253, 0.42);
+  border-radius: var(--radius-pill);
+  background: rgba(124, 91, 201, 0.18);
+  color: #e6ddff;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+}
+
+.todo-badge--inline {
+  border-color: var(--border-strong);
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.todo-icon {
+  width: 2.6rem;
+  height: 2.6rem;
+  margin-bottom: 0.35rem;
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.42);
+  stroke-width: 1.1;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.todo-title {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.todo-path {
+  max-width: 40ch;
+  color: var(--hero-muted);
+  font-size: 0.8rem;
+}
+
+/* Demo placeholder. */
+.demo {
+  width: 100%;
+}
+
+.demo__frame {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  aspect-ratio: 16 / 9;
+  padding: 1.5rem;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+  text-align: center;
+}
+
+.demo__frame .todo-icon {
+  stroke: var(--accent);
+  opacity: 0.65;
+}
+
+.demo__frame .todo-path {
+  color: var(--text-muted);
+}
+
+.demo figcaption {
+  margin-top: 0.9rem;
+  color: var(--text-muted);
+  font-size: 0.84rem;
+}
+
+/* Feature highlight grid. */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--feature-line);
+  border-radius: var(--radius-xl);
+  background: var(--feature-line);
+  box-shadow: var(--shadow-md);
+  list-style: none;
+}
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: clamp(1.35rem, 2.4vw, 1.85rem);
+  background: var(--feature-card);
+  transition: background-color var(--speed) ease;
+}
+
+.feature-card:hover {
+  background: var(--feature-card-hover);
+}
+
+.feature-card__icon {
+  display: block;
+  width: 1.55rem;
+  height: 1.55rem;
+  margin-bottom: 0.35rem;
+  color: var(--feature-icon);
+}
+
+.feature-card__icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.feature-card__title {
+  color: var(--feature-label);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.feature-card__text {
+  color: var(--feature-text);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+/* Four-step workflow. */
+.workflow {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.workflow__step {
+  display: grid;
+  grid-template-columns: 4rem minmax(0, 1fr);
+  gap: clamp(1rem, 2.5vw, 1.75rem);
+  padding: clamp(1.4rem, 2.6vw, 2rem) clamp(1.25rem, 3vw, 2rem);
+  border-bottom: 1px solid var(--border);
+}
+
+.workflow__step:last-child {
+  border-bottom: 0;
+}
+
+.workflow__number {
+  color: var(--accent);
+  font-family: var(--font-brand);
+  font-size: clamp(1.35rem, 2.2vw, 1.65rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.workflow__content h3 {
+  margin-bottom: 0.45rem;
+}
+
+.workflow__content p {
+  max-width: 54ch;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+/* Tech list and limits. */
+.tech-list {
+  border-top: 1px solid var(--border-strong);
+}
+
+.tech-list > div {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.tech-list dt {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.tech-list dd {
+  font-weight: 600;
+}
+
+.limits {
+  padding: clamp(1.25rem, 3vw, 1.75rem);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.limits li {
+  position: relative;
+  padding-left: 1.1rem;
+  color: var(--text-muted);
+  font-size: 0.91rem;
+}
+
+.limits li::before {
+  position: absolute;
+  top: 0.72em;
+  left: 0;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--accent);
+  content: "";
+}
+
+.limits li + li {
+  margin-top: 0.7rem;
+}
+
+/* Download panel. */
+.download-copy h2 {
+  font-size: clamp(2rem, 4.5vw, 3rem);
+}
+
+.download-copy > p {
+  max-width: 52ch;
+  margin-top: 1rem;
+  color: var(--text-muted);
+  text-wrap: pretty;
+}
+
+.download-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-top: 1.6rem;
+}
+
+.download-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.55rem;
+}
+
+.download-option .button {
+  width: 100%;
+}
+
+.download-option__note {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.todo-note {
+  margin-top: 1rem;
+  color: var(--text-muted);
+  font-size: 0.83rem;
+  line-height: 1.7;
+}
+
+.todo-note .todo-badge {
+  margin-right: 0.4rem;
+  vertical-align: middle;
+}
+
+.requirements {
+  display: grid;
+  align-content: start;
+  gap: 0.85rem;
+}
+
+.requirements li {
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.requirements li:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.requirements strong {
+  display: block;
+  margin-bottom: 0.1rem;
+  color: var(--text);
+  font-size: 0.86rem;
+}
+
+.footer-meta p + p {
+  margin-top: 0.25rem;
+}
+
+.todo-inline {
+  padding: 0.08rem 0.3rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+/* Utility controls. */
+.back-to-top {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-md);
+  transition: transform var(--speed) var(--ease-out), border-color var(--speed) ease;
+}
+
+.back-to-top:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.back-to-top .icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* One orchestrated load for the hero. */
+.js .hero__mark,
+.js .hero__title,
+.js .hero__identity,
+.js .hero__intro,
+.js .hero .button,
+.js .hero-shot {
+  opacity: 0;
+  animation: hero-rise 700ms var(--ease-out) forwards;
+}
+
+.js .hero__identity {
+  animation-delay: 80ms;
+}
+
+.js .hero__intro {
+  animation-delay: 160ms;
+}
+
+.js .hero .button {
+  animation-delay: 240ms;
+}
+
+.js .hero-shot {
+  animation-delay: 320ms;
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .hero__mark,
+  .js .hero__title,
+  .js .hero__identity,
+  .js .hero__intro,
+  .js .hero .button,
+  .js .hero-shot {
+    opacity: 1;
+    animation: none;
+  }
+
+  .hero__glow,
+  .hero-shot__frame {
+    transition: none;
+  }
+}
