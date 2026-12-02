@@ -51,10 +51,9 @@
 
     "demo.title.lead": "See",
     "demo.title.tail": "at work",
-    "demo.intro": "The demo shows real recordings of the app, from the frontend to the backend response. Media will appear once the files are added.",
-    "demo.todoTitle": "Demo media not available yet",
-    "demo.todoLead": "Add a screenshot, GIF, or short video to",
-    "demo.caption": "Placeholder: real demo media has not been added yet.",
+    "demo.intro": "The demo is a real recording of the app: a typed command, then the model's reply in the chat window.",
+    "demo.mediaAlt": "S1LF1 screen recording on Windows: the chat window with the companion character, a typed greeting, and a reply from the AI model.",
+    "demo.caption": "Real recording: typing a greeting, then asking for the capability list and reading the reply in the chat window.",
 
     "work.title": "How it works",
     "work.intro.lead": "You just speak or type. The AI model picks the step it needs to take, then",

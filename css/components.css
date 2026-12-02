@@ -82,54 +82,23 @@
   color: var(--accent-strong);
 }
 
-.todo-icon {
-  width: 2.6rem;
-  height: 2.6rem;
-  margin-bottom: 0.35rem;
-  fill: none;
-  stroke: rgba(255, 255, 255, 0.42);
-  stroke-width: 1.1;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.todo-title {
-  font-size: 1rem;
-  font-weight: 600;
-}
-
-.todo-path {
-  max-width: 40ch;
-  color: var(--hero-muted);
-  font-size: 0.8rem;
-}
-
-/* Demo placeholder. */
+/* Demo recording. */
 .demo {
   width: 100%;
 }
 
 .demo__frame {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.55rem;
-  aspect-ratio: 16 / 9;
-  padding: 1.5rem;
-  border: 1px dashed var(--border-strong);
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
   border-radius: var(--radius-xl);
   background: var(--surface);
-  text-align: center;
+  box-shadow: var(--shadow-md);
 }
 
-.demo__frame .todo-icon {
-  stroke: var(--accent);
-  opacity: 0.65;
-}
-
-.demo__frame .todo-path {
-  color: var(--text-muted);
+.demo__media {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .demo figcaption {
@@ -364,16 +333,6 @@
 
 .footer-meta p + p {
   margin-top: 0.25rem;
-}
-
-.todo-inline {
-  padding: 0.08rem 0.3rem;
-  border: 1px solid var(--border-strong);
-  border-radius: 4px;
-  background: var(--accent-soft);
-  color: var(--accent-strong);
-  font-size: 0.78rem;
-  font-weight: 600;
 }
 
 /* Utility controls. */
